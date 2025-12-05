@@ -1,0 +1,246 @@
+/* Encabezado */
+header {
+    background-color: #009E8D;
+    color: #003053;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+/* Barra de navegacion */
+nav ul {
+    list-style: none;
+    background-color: #005F87;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+
+nav ul li {
+    padding: 14px 20px;
+}
+
+nav ul li a {
+    color: #00F9C7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bonito {
+        display: flex;
+        background-color: #005F87;
+}
+
+.bonito a {
+        color: #042842;
+        padding: 14px 20px;
+        text-decoration: none;
+        text-align: center;
+}
+
+.bonito a:hover {
+        background-color: #19cac1;
+        color: rgb(45, 107, 56);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: DejaVu Serif, Espoir Serif, Calibri (MS);
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+.hero {
+    background: url(https://i.pinimg.com/1200x/4c/e5/bc/4ce5bc60a2473977a4d8823ac0e8b96a.jpg) no-repeat center center/cover;
+    color: #00F9C7;
+    text-align: center;
+    padding: 5rem 2rem;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+
+.btn {
+    background-color: #ffffff;
+    color: #00456E;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+} 
+
+.btn:hover {
+    background-color: #00F9C7 ;
+    color: #1f7517;
+}
+
+.areas {
+    display: grid;
+    grid-template-columns: repeat(autofit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 3rem 2rem;
+}
+
+.area-terrestre {
+    background-color: #fff1d6;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.area-acuatica {
+    background-color: rgb(208, 230, 255);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.area-aerea {
+    background-color: rgb(224, 209, 226);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.area:hover {
+    transform: translateY(-5px);
+}
+
+.areas img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: transform 0.3s;
+}
+
+.areas img:hover {
+    transform: scale(1.05);
+}
+
+.areas h2 {
+    margin-bottom: 0.5rem;
+}
+
+.area-terrestre a {
+    color: #af955b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.area-acuatica a {
+    color: #506ff7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.area-aerea a {
+    color: #a56eb6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #005F87;
+    color: #003053;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+.resaltar1 {
+    color: #632116;
+}
+
+.resaltar2 {
+    color: #005F87;
+}
+
+.resaltar3 {
+    color: #3c273f;
+}
+
+.btn1:hover {
+    background-color: #6b4a3a ;
+    color: #e5eee4;
+}
+
+.btn2:hover {
+    background-color: #3a8af3 ;
+    color: #ffffff;
+}
+
+.btn3:hover {
+    background-color: #4c3d75 ;
+    color: #ffffff;
+}
